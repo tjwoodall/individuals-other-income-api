@@ -130,9 +130,9 @@ paths:
                         example: '2021-04-06T09:37:17.000Z'
                       businessReceipts:
                         type: array
+                        description: Financial details about business receipts.
                         items: &ref_0
                           type: object
-                          description: Financial details about business receipts.
                           properties:
                             grossAmount:
                               type: number
@@ -150,9 +150,9 @@ paths:
                             - taxYear
                       allOtherIncomeReceivedWhilstAbroad:
                         type: array
+                        description: Financial details about all other income received whilst abroad income.
                         items: &ref_1
                           type: object
-                          description: Financial details about all other income received whilst abroad income.
                           properties:
                             countryCode:
                               type: string
@@ -285,9 +285,9 @@ paths:
                         example: '2021-04-06T09:37:17.000Z'
                       postCessationReceipts:
                         type: array
+                        description: Details of sum received related to the carrying on of the trade after a business ceases to carry on.
                         items: &ref_7
                           type: object
-                          description: Details of sum received related to the carrying on of the trade after a business ceases to carry on.
                           properties:
                             customerReference:
                               type: string
@@ -330,9 +330,11 @@ paths:
                             - taxYearIncomeToBeTaxed
                       businessReceipts:
                         type: array
+                        description: Financial details about business receipts.
                         items: *ref_0
                       allOtherIncomeReceivedWhilstAbroad:
                         type: array
+                        description: Financial details about all other income received whilst abroad income.
                         items: *ref_1
                       overseasIncomeAndGains:
                         type: object
@@ -361,9 +363,11 @@ paths:
                         example: '2021-04-06T09:37:17.000Z'
                       postCessationReceipts:
                         type: array
+                        description: Details of sum received related to the carrying on of the trade after a business ceases to carry on.
                         items: *ref_7
                       allOtherIncomeReceivedWhilstAbroad:
                         type: array
+                        description: Financial details about all other income received whilst abroad income.
                         items: *ref_1
                       overseasIncomeAndGains:
                         type: object
@@ -687,6 +691,7 @@ paths:
           schema: *ref_15
           required: false
       requestBody:
+        required: true
         content:
           application/json:
             schema:
@@ -698,12 +703,15 @@ paths:
                   properties:
                     postCessationReceipts:
                       type: array
+                      description: Details of sum received related to the carrying on of the trade after a business ceases to carry on.
                       items: *ref_7
                     businessReceipts:
                       type: array
+                      description: Financial details about business receipts.
                       items: *ref_0
                     allOtherIncomeReceivedWhilstAbroad:
                       type: array
+                      description: Financial details about all other income received whilst abroad income.
                       items: *ref_1
                     overseasIncomeAndGains:
                       type: object
@@ -726,9 +734,11 @@ paths:
                   properties:
                     postCessationReceipts:
                       type: array
+                      description: Details of sum received related to the carrying on of the trade after a business ceases to carry on.
                       items: *ref_7
                     allOtherIncomeReceivedWhilstAbroad:
                       type: array
+                      description: Financial details about all other income received whilst abroad income.
                       items: *ref_1
                     overseasIncomeAndGains:
                       type: object
