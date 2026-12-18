@@ -1,6 +1,6 @@
 openapi: 3.0.3
 info:
-  title: "Individuals Other Income (MTD) [test only]"
+  title: Individuals Other Income (MTD)
   description: "The following endpoints are stateful in the Sandbox:\n* Retrieve Other\
     \ Income\n* Create and Amend Other Income\n* Delete Other Income\n\n# Send fraud\
     \ prevention data\nHMRC monitors transactions to help protect your customers'\
